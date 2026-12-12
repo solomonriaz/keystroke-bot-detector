@@ -1,0 +1,133 @@
+{
+  "data": {
+    "people": 51,
+    "attempts_per_person": 400,
+    "people_train_val_test": [
+      28,
+      8,
+      15
+    ],
+    "simulated_attempts_per_generator": 4000,
+    "human_fpr_target": 0.01
+  },
+  "seen_generator": {
+    "constant": {
+      "bots_caught": 1.0,
+      "people_challenged": 0.003,
+      "roc_auc": 1.0,
+      "with_rule_bots_caught": 1.0,
+      "with_rule_people_challenged": 0.0028
+    },
+    "uniform": {
+      "bots_caught": 0.923,
+      "people_challenged": 0.0038,
+      "roc_auc": 0.9975,
+      "with_rule_bots_caught": 0.895,
+      "with_rule_people_challenged": 0.0035
+    },
+    "gaussian": {
+      "bots_caught": 0.9038,
+      "people_challenged": 0.0037,
+      "roc_auc": 0.997,
+      "with_rule_bots_caught": 0.8848,
+      "with_rule_people_challenged": 0.0025
+    },
+    "per_key": {
+      "bots_caught": 0.7395,
+      "people_challenged": 0.003,
+      "roc_auc": 0.9858,
+      "with_rule_bots_caught": 0.6993,
+      "with_rule_people_challenged": 0.0028
+    },
+    "marginal": {
+      "bots_caught": 0.2347,
+      "people_challenged": 0.0033,
+      "roc_auc": 0.9194,
+      "with_rule_bots_caught": 0.146,
+      "with_rule_people_challenged": 0.0025
+    },
+    "replay": {
+      "bots_caught": 0.0055,
+      "people_challenged": 0.0037,
+      "roc_auc": 0.5368,
+      "with_rule_bots_caught": 0.004,
+      "with_rule_people_challenged": 0.0035
+    }
+  },
+  "unseen_generator": {
+    "constant": {
+      "bots_caught": 0.0,
+      "people_challenged": 0.0017,
+      "roc_auc": 0.9846,
+      "with_rule_bots_caught": 1.0,
+      "with_rule_people_challenged": 0.0022
+    },
+    "uniform": {
+      "bots_caught": 0.799,
+      "people_challenged": 0.0033,
+      "roc_auc": 0.9917,
+      "with_rule_bots_caught": 0.7867,
+      "with_rule_people_challenged": 0.0035
+    },
+    "gaussian": {
+      "bots_caught": 0.649,
+      "people_challenged": 0.0032,
+      "roc_auc": 0.9814,
+      "with_rule_bots_caught": 0.7115,
+      "with_rule_people_challenged": 0.0033
+    },
+    "per_key": {
+      "bots_caught": 0.4733,
+      "people_challenged": 0.0042,
+      "roc_auc": 0.9687,
+      "with_rule_bots_caught": 0.368,
+      "with_rule_people_challenged": 0.0023
+    },
+    "marginal": {
+      "bots_caught": 0.0612,
+      "people_challenged": 0.0037,
+      "roc_auc": 0.8083,
+      "with_rule_bots_caught": 0.0375,
+      "with_rule_people_challenged": 0.0033
+    },
+    "replay": {
+      "bots_caught": 0.004,
+      "people_challenged": 0.0022,
+      "roc_auc": 0.5225,
+      "with_rule_bots_caught": 0.0043,
+      "with_rule_people_challenged": 0.0032
+    }
+  },
+  "baseline_steadiness_rule": {
+    "constant": {
+      "bots_caught": 1.0,
+      "people_challenged": 0.0035,
+      "roc_auc": 1.0
+    },
+    "uniform": {
+      "bots_caught": 0.1388,
+      "people_challenged": 0.0035,
+      "roc_auc": 0.9016
+    },
+    "gaussian": {
+      "bots_caught": 0.3362,
+      "people_challenged": 0.0035,
+      "roc_auc": 0.9314
+    },
+    "per_key": {
+      "bots_caught": 0.0005,
+      "people_challenged": 0.0035,
+      "roc_auc": 0.2121
+    },
+    "marginal": {
+      "bots_caught": 0.0032,
+      "people_challenged": 0.0035,
+      "roc_auc": 0.3294
+    },
+    "replay": {
+      "bots_caught": 0.0018,
+      "people_challenged": 0.0035,
+      "roc_auc": 0.4999
+    }
+  }
+}
