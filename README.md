@@ -1,5 +1,7 @@
 # keystroke-bot-detector
 
+[![tests](https://github.com/solomonriaz/keystroke-bot-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/keystroke-bot-detector/actions/workflows/tests.yml)
+
 Can you tell a person from a script just by how they type a password?
 This trains a detector on 20,400 real attempts at typing `.tie5Roanl`
 (51 people, 400 each) and tests it against six simulated typing scripts,
@@ -84,6 +86,7 @@ jumpy the rhythm is. The model is scikit-learn's
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+pip install pytest && pytest -q   # unit tests, no data needed
 python scripts/download.py   # fetches the CMU data into data/
 python train.py              # prints the tables and writes metrics.json
 ```
