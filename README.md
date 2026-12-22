@@ -15,6 +15,11 @@ timing alone. The numbers below show where each line falls.
 > scripts are written in `src/bots.py` and described there; nothing here
 > was measured against real bot traffic.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="The closer a script copies a person, the less often it is caught. fixed delays 100.00%; random delays 92.30%; jitter around an average person 90.38%; each key's own human timing 73.95%; timings mixed from real attempts 23.47%; replay of a real attempt 0.55%">
+</picture>
+
 ## Results
 
 From `metrics.json`, written by `python train.py`. People are split by
